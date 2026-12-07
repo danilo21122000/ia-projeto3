@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checked_at": "2026-12-05T01:18:49.240098+00:00",
+  "protocol_sha256": "8d083e6ac557803345859447f9c862e4770a757529985d438e38acdd364ea6f5",
+  "checks": [
+    "split integrity",
+    "train-only normalization",
+    "shapes and parameters",
+    "finite gradients",
+    "optimizer updates weights",
+    "checkpoint round trip",
+    "metrics from counts"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "settings": {
+    "epochs": 10,
+    "batch_size": 64,
+    "eval_batch_size": 512,
+    "lr": 0.01,
+    "momentum": 0.9,
+    "threads": 4,
+    "split_seed": 42,
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "representative_seed": 17,
+    "train_size": 50000,
+    "validation_size": 10000,
+    "test_size": 10000,
+    "criterion": "CrossEntropyLoss",
+    "device": "cpu"
+  },
+  "normalization": {
+    "mean": 0.1307731046418567,
+    "std": 0.308230639264097,
+    "scale": "pixel/255",
+    "estimated_on": "train_50000",
+    "ddof": 0
+  },
+  "counts": {
+    "original_train": [
+      5923,
+      6742,
+      5958,
+      6131,
+      5842,
+      5421,
+      5918,
+      6265,
+      5851,
+      5949
+    ],
+    "train": [
+      4936,
+      5618,
+      4965,
+      5109,
+      4868,
+      4518,
+      4932,
+      5221,
+      4876,
+      4957
+    ],
+    "validation": [
+      987,
+      1124,
+      993,
+      1022,
+      974,
+      903,
+      986,
+      1044,
+      975,
+      992
+    ],
+    "test": [
+      980,
+      1135,
+      1032,
+      1010,
+      982,
+      892,
+      958,
+      1028,
+      974,
+      1009
+    ]
+  },
+  "train_indices_sha256": "2426d37b3e44756817390f32efabba67ea9ad457f759e462fbf668137a57b4f1",
+  "validation_indices_sha256": "829d1431018b38bc9689150e215adc5a6fe91609e70614fe244cf83a9d1b9869",
+  "original_images_sha256": "741c988805d008ac6e4c904b69001ba184c24b2c540a4ef403f4c71b676cf757",
+  "original_labels_sha256": "e474323ac02fc156161b0bbb1f8c9cfeb327a74bcd9f9680a8385269a24f566c",
+  "test_images_sha256": "6d87418db22cc8025d05968bec9bd5c3932904b23485740db143a061a2c9d161",
+  "test_labels_sha256": "2fd8de6bdb8d11780b4b96dc57847bcfe6953f7c32aa48bfcd8237c3b7847243"
+}

@@ -1,0 +1,9 @@
+{
+  "first_test_evaluation_started_at": "2026-12-05T01:23:00.891535+00:00",
+  "selection_frozen_at": "2026-12-05T01:21:03.835449+00:00",
+  "selection_sha256": "f1617f0e89f5ad6b1985fdfb433739a2950ff879fa389f64abe2dfe506a4ed10",
+  "last_successful_evaluation_at": "2026-12-05T01:23:10.096442+00:00",
+  "evaluated_runs": 12,
+  "verified_prediction_files": true,
+  "verified_metrics": true
+}

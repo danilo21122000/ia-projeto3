@@ -1,0 +1,59 @@
+# Dados, pesos e todas as novas execuções
+/dados_mnist/
+/data/raw/
+/resultados/
+/.reproducoes/
+/saidas/
+*.pt
+*.pth
+*.joblib
+*.pkl
+*.pickle
+*.onnx
+# Ambiente, caches e ferramentas locais
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.ipynb_checkpoints/
+tmp/
+.vscode/
+.idea/
+.codex/
+.agents/
+.aws/
+# Segredos e arquivos pessoais
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets*
+estudo/
+planejamento/
+conversas/
+notas_pessoais/
+# Relatório e diagramação
+relatorio/
+report/
+output/
+gerar_relatorio.py
+relatorio_overleaf.zip
+*.tex
+*.pdf
+*.aux
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+# Temporários
+*.log
+*.tmp
+*.download
+*~
+.DS_Store
